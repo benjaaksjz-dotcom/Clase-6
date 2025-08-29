@@ -1,0 +1,14 @@
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\bin\Debug\net8.0\benjamin_clase6_POO.exe
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\bin\Debug\net8.0\benjamin_clase6_POO.deps.json
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\bin\Debug\net8.0\benjamin_clase6_POO.runtimeconfig.json
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\bin\Debug\net8.0\benjamin_clase6_POO.dll
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\bin\Debug\net8.0\benjamin_clase6_POO.pdb
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\benjamin_clase6_POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\benjamin_clase6_POO.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\benjamin_clase6_POO.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\benjamin_clase6_POO.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\benjamin_clase6_POO.dll
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\refint\benjamin_clase6_POO.dll
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\benjamin_clase6_POO.pdb
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\benjamin_clase6_POO.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\benjamin_clase6_POO\obj\Debug\net8.0\ref\benjamin_clase6_POO.dll
